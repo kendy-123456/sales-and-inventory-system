@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Encryption/datahelper.csproj" />
+  <Project Path="finals/finals.csproj" />
+</Solution>
